@@ -1,0 +1,12 @@
+{
+  "name": "detona-ralph",
+  "version": "1.0.0",
+  "description": "Game Detona Ralph em Node.js com Docker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
